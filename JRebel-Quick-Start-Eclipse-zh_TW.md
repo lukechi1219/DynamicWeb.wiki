@@ -61,6 +61,7 @@ JRebel has changed the way developers code in Java. Never again will you need to
 2016-04-25 13:48:25 JRebel:  #####################################################
 ```
 
+![](http://manuals.zeroturnaround.com/jrebel/_images/eclipse-jrebel-server-config.png)
 
 ## Project configuration
 Mapping your workspace to the deployed application
@@ -74,15 +75,34 @@ Mapping your workspace to the deployed application
 * When working with WAR files, the rebel.xml should be located within the WEB-INF/classes folder.
 * EAR files require a rebel.xml for each internal EAR module (that means JARs and WARs).
 
-
+![](http://manuals.zeroturnaround.com/jrebel/_images/eclipse-jrebel-config-center-enable-nature.png)
 
 ## Reload your code
 JRebel in action
 
-1. Make sure Project > Build Automatically is enabled!
+1. 確定 Eclipse 的 Project > Build Automatically is enabled!
 1. Restart your Java application.
 1. Change something in the application code.
 1. Refresh the application in the browser to see the changes!
 
 > JRebel relies upon your IDE to do the compiling. Enabling Build Automatically <br>
  ensures that your .java files are compiled to .class files.
+
+## 備註: 調整 Tomcat 設定
+ref: https://asadbukhariblog.wordpress.com/2015/09/13/jrebel-eclipse/
+
+> Launch Tomcat configurations and make following changes in Overview tab
+
+![](https://asadbukhariblog.files.wordpress.com/2015/09/jrebel01_20150913161711_java-servers-tomcat-v7-0-server-at-localhost-server-eclipse.png)
+
+.
+
+> In Modules tab edit the modules by **un-checking Auto Reload**
+
+![](https://asadbukhariblog.files.wordpress.com/2015/09/jrebel01_20150913092609_java-servers-tomcat-v7-0-server-at-localhost-server-eclipse.png)
+
+.
+
+> You have completed JRebel configurations. Make sure that Tomcat configurations include the pointed out string in VM arguments
+
+![](https://asadbukhariblog.files.wordpress.com/2015/09/jrebel01_20150913162259_edit-configuration.png)
