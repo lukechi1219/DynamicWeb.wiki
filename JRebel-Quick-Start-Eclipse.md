@@ -46,26 +46,29 @@ Adding JRebel agent to your server or standalone application
 ```
 
 
-Project configuration
+## Project configuration
 Mapping your workspace to the deployed application
-Open Help > JRebel Configuration > Projects.
-Select the jrebel-ide-icon check-box next to your project. This will generate rebel.xml and keep it up to date.
-Redeploy your application!
 
-When building your application, rebel.xml should be included within the application archive.
-In case of JAR files, rebel.xml should be included in the root folder.
-When working with WAR files, the rebel.xml should be located within the WEB-INF/classes folder.
-EAR files require a rebel.xml for each internal EAR module (that means JARs and WARs).
+1. Open Help > JRebel Configuration > Projects.
+1. Select the jrebel-ide-icon check-box next to your project. This will generate rebel.xml and keep it up to date.
+1. Redeploy your application!
+
+> When building your application, rebel.xml should be included within the application archive.
+* In case of JAR files, rebel.xml should be included in the root folder.
+* When working with WAR files, the rebel.xml should be located within the WEB-INF/classes folder.
+* EAR files require a rebel.xml for each internal EAR module (that means JARs and WARs).
 
 
 
-Reload your code
+## Reload your code
 JRebel in action
-Make sure Project > Build Automatically is enabled!
-Restart your Java application.
-Change something in the application code.
-Refresh the application in the browser to see the changes!
 
-JRebel relies upon your IDE to do the compiling. Enabling Build Automatically ensures that your .java files are compiled to .class files.
+1. Make sure Project > Build Automatically is enabled!
+1. Restart your Java application.
+1. Change something in the application code.
+1. Refresh the application in the browser to see the changes!
+
+> JRebel relies upon your IDE to do the compiling. Enabling Build Automatically <br>
+ ensures that your .java files are compiled to .class files.
 
 
