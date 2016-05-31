@@ -6,7 +6,7 @@ https://zeroturnaround.com/software/jrebel/quickstart/eclipse/
 ## JRebel 簡介
 
 > from http://chen7768.blogspot.tw/2011/04/jrebel.html <br>
- 以每個工程師去寫 web 而言，平均至少要花約 30~60 次來重啟 tomcat ，每一次重啟 tomcat 後再加上登入到需要的頁面再做測試，每次約要 2-3 分鐘。 30*2 ~ 60*3 = 60 ~ 180 分鐘。
+ 以每個工程師去寫 web 而言，平均至少要花約 30~60 次來重啟 tomcat ，每一次重啟 tomcat 後再加上登入到需要的頁面再做測試，每次約要 2-3 分鐘。 30 * 2 ~ 60 * 3 = 60 ~ 180 分鐘。
 
 > 最近試了一下 JRebel ，發現他的神奇之處，Java compile 完後馬上就可以試改過後的結果，不用等 1 鐘後 tomcat 重啟然後還要重新 login 到需要的 page 再測試跑完的結果。用 JRebel 做為中介去開發，每天省下兩小時，不只可以提高生產率，也可以讓自己有多餘的時間去休息。
 
