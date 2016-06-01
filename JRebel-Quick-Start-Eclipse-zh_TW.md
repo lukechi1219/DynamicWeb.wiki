@@ -3,6 +3,10 @@ JRebel 快速入門 for Eclipse
 
 https://zeroturnaround.com/software/jrebel/quickstart/eclipse/
 
+60 Second Introduction to JRebel <br>
+https://vimeo.com/112443042
+
+
 ## JRebel 簡介
 
 > from http://chen7768.blogspot.tw/2011/04/jrebel.html <br>
