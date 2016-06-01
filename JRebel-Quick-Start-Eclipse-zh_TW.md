@@ -6,6 +6,10 @@ https://zeroturnaround.com/software/jrebel/quickstart/eclipse/
 60 Second Introduction to JRebel <br>
 https://vimeo.com/112443042
 
+http://zeroturnaround.com/company/ <br>
+http://zeroturnaround.com/rebellabs/developer-productivity-report-2012-java-tools-tech-devs-and-data/ <br>
+http://zeroturnaround.com/rebellabs/developer-productivity-report-2016-java-tools-and-technologies-sneak-peek/ <br>
+http://files.zeroturnaround.com/pdf/JRebelWhitePaper2014.pdf <br>
 
 ## JRebel 簡介
 
