@@ -3,7 +3,7 @@ JRebel 快速入門 for Eclipse
 
 https://zeroturnaround.com/software/jrebel/quickstart/eclipse/
 
-60 Second Introduction to JRebel <br>
+60 秒 JRebel 簡介 <br>
 https://vimeo.com/112443042
 
 http://zeroturnaround.com/company/ <br>
@@ -59,10 +59,11 @@ http://files.zeroturnaround.com/pdf/JRebelWhitePaper2014.pdf <br>
 ```
 What is myJRebel? The home of your JRebel.
 
-JRebel has changed the way developers code in Java. Never again will you need to redeploy your application <br>
- to see the impact of code updates. Make changes and JRebel applies them instantly to your running application. <br>
- myJRebel brings these capabilities to you for free for personal, non-commercial use only. All you need to do <br>
- is allow sharing your usage statistics on a social network.
+JRebel has changed the way developers code in Java. Never again will you need to redeploy your application to see the impact of
+ code updates. Make changes and JRebel applies them instantly to your running application. myJRebel brings these capabilities
+ to you for free for personal, non-commercial use only.
+
+All you need to do is allow sharing your usage statistics on a social network.
 ```
 
 ## Startup 設定
