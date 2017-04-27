@@ -48,7 +48,13 @@ http://files.zeroturnaround.com/pdf/JRebelWhitePaper2014.pdf <br>
 1. ~輸入表單, 可以有 7 天免費試用期.~ 在 https://my.jrebel.com 用 fb 或 twitter 帳號登入就可以免費使用 JRebel.
 1. 按下 Activate JRebel.
 
-![](http://manuals.zeroturnaround.com/jrebel/_images/eclipse-activation-jrebel.png)
+![](https://raw.githubusercontent.com/lukechi1219/DynamicWeb/master/frontend/images/my_jrebel_01.png)
+![](https://raw.githubusercontent.com/lukechi1219/DynamicWeb/master/frontend/images/my_jrebel_02.png)
+![](https://raw.githubusercontent.com/lukechi1219/DynamicWeb/master/frontend/images/my_jrebel_03.png)
+![](https://raw.githubusercontent.com/lukechi1219/DynamicWeb/master/frontend/images/my_jrebel_04.png)
+![](https://raw.githubusercontent.com/lukechi1219/DynamicWeb/master/frontend/images/my_jrebel_05.png)
+![](https://raw.githubusercontent.com/lukechi1219/DynamicWeb/master/frontend/images/my_jrebel_06.png)
+![](https://raw.githubusercontent.com/lukechi1219/DynamicWeb/master/frontend/images/my_jrebel_07.png)
 
 > 密技: 用 fb 或 twitter 帳號登入就可以免費使用 JRebel. <br>
  https://my.jrebel.com
