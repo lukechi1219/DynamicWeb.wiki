@@ -45,11 +45,8 @@ http://files.zeroturnaround.com/pdf/JRebelWhitePaper2014.pdf <br>
 取得 license
 
 1. 在 Eclipse 上方選單選擇 Help > JRebel Activation.
-1. 輸入表單, 可以有 7 天免費試用期.
+1. ~輸入表單, 可以有 7 天免費試用期.~ 在 https://my.jrebel.com 用 fb 或 twitter 帳號登入就可以免費使用 JRebel.
 1. 按下 Activate JRebel.
-
-> JRebel 將會用提示訊息通知你 license 已經被開通了. <br>
- 你也可以從 Help > JRebel Configuration 看到你的 license 狀態 .
 
 ![](http://manuals.zeroturnaround.com/jrebel/_images/eclipse-activation-jrebel.png)
 
